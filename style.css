@@ -4,7 +4,7 @@
   font-family: "Open Sans", sans-serif;
 }
 
-/* nav css */
+/* nav css start*/
 img {
   max-width: 100%;
 }
@@ -52,3 +52,30 @@ nav {
  .nav-btn{
       justify-self: end;
  }
+ /* nav css end*/
+ 
+ /* hero section css start */
+ .hero {
+  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('./images/banner.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-align: center;
+  padding: 120px 0; 
+}
+.hero h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+.hero h1 em {
+  font-style: italic;
+}
+.hero p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 30px auto; 
+  line-height: 1.6;
+  color: #FFFFFF;
+}
+ /* hero section css end */
